@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabaya Hut Bakery | Bakery in Fresno, CA</title>
+<style>:root{--akzent:#D9822B}</style>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body.k{--bg:#0a0a0b;--fg:#f2efe9;--mut:rgba(242,239,233,.62);--line:rgba(242,239,233,.14);background:var(--bg);color:var(--fg);
+  font-family:"Segoe UI Variable Display","Segoe UI","Helvetica Neue",Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.k-hell{--bg:#f4f2ee;--fg:#111;--mut:rgba(17,17,17,.6);--line:rgba(17,17,17,.12)}
+body.k-serif .k-h1,body.k-serif .k-h2,body.k-serif .k-statement,body.k-serif .k-logo{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:400;letter-spacing:-.02em}
+a{color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.k-ph{width:100%;height:100%;background:radial-gradient(120% 90% at 30% 20%,color-mix(in srgb,var(--akzent) 40%,#333),#0b0b0b)}
+.k-wrap{max-width:1240px;margin:0 auto;padding:0 6vw}
+.k-h1{font-size:clamp(2.3rem,10vw,10.5rem);line-height:.92;font-weight:600;letter-spacing:-.045em;text-transform:none;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.k-h2{font-size:clamp(1.9rem,6vw,5.6rem);line-height:.98;font-weight:600;letter-spacing:-.035em;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+.k-lead{font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.55;color:var(--mut);max-width:34em;margin-top:1.2em}
+.k-btn{display:inline-flex;align-items:center;gap:.6em;margin-top:2rem;padding:1em 1.7em;border-radius:999px;background:var(--fg);color:var(--bg);
+  text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.02em;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .3s}
+.k-btn::after{content:"\2192";transition:transform .35s}
+.k-btn:hover{transform:translateY(-2px)} .k-btn:hover::after{transform:translateX(4px)} .k-btn:active{transform:scale(.97)}
+/* Vorhang beim Laden */
+.k-curtain{position:fixed;inset:0;z-index:100;background:#050505;display:grid;place-items:center;color:#f2efe9;
+  font-size:clamp(1.4rem,3vw,2.4rem);letter-spacing:.5em;text-transform:uppercase;animation:k-cur 1.5s .5s cubic-bezier(.7,0,.2,1) forwards}
+.k-curtain span{opacity:0;animation:k-in .9s .1s forwards}
+@keyframes k-cur{to{transform:translateY(-100%)}} @keyframes k-in{to{opacity:1}}
+/* Filmkorn + Vignette */
+body.k::before{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:k-grain .9s steps(5) infinite}
+@keyframes k-grain{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,4%)}100%{transform:translate(5%,-2%)}}
+/* Navigation */
+.k-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:22px 6vw;
+  mix-blend-mode:difference;color:#fff}
+.k-logo{font-weight:700;letter-spacing:.32em;text-transform:uppercase;text-decoration:none;font-size:.95rem}
+.k-nav nav{display:flex;gap:2rem} .k-nav nav a{text-decoration:none;font-size:.88rem;opacity:.85;position:relative}
+.k-nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s}
+.k-nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(max-width:760px){.k-nav nav{display:none}}
+/* Szenen: Hoehe = Laenge der Szene, Inhalt bleibt kleben */
+[data-scene]{position:relative;--p:0}
+.k-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.k-media{position:absolute;inset:0;overflow:hidden}
+.k-media img,.k-media .k-ph{will-change:transform;transform:scale(calc(1.28 - var(--p)*.28)) translateY(calc(var(--p)*-4%))}
+.k-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.6) 100%);pointer-events:none}
+/* Hero: Foto startet als Rahmen und waechst zum Vollbild */
+.k-hero{height:230vh}
+.k-frame{clip-path:inset(max(0%,calc(16% - var(--p)*30%)) max(0%,calc(24% - var(--p)*44%)) max(0%,calc(16% - var(--p)*30%)) round max(0px,calc(28px - var(--p)*56px)))}
+.k-hero .k-shade{opacity:calc(var(--p)*1.6)}
+.k-hero .k-sticky{background:#0a0a0b}
+.k-hero-copy{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 6vw;
+  color:#fff;text-shadow:0 2px 40px rgba(0,0,0,.35);transform:translateY(calc(var(--p)*-18vh));opacity:calc(1 - var(--p)*1.7)}
+.k-hero .k-sub{margin-top:1.4rem;font-size:clamp(1rem,1.5vw,1.25rem);max-width:30em;opacity:.88}
+.k-hero .k-btn{background:#fff;color:#000;text-shadow:none}
+.k-hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:.7rem;letter-spacing:.4em;text-transform:uppercase;color:#fff;
+  mix-blend-mode:difference;display:flex;flex-direction:column;align-items:center;gap:10px;opacity:calc(1 - var(--p)*4)}
+.k-hint span{width:1px;height:46px;background:currentColor;transform-origin:top;animation:k-line 2s infinite cubic-bezier(.7,0,.3,1)}
+@keyframes k-line{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* Wort-fuer-Wort Einblendung des Titels beim Laden */
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+[data-split] .w>i{display:inline-block;font-style:normal;transform:translateY(105%);animation:k-up 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes k-up{to{transform:none}}
+/* Vollbild-Szene */
+.k-full{height:190vh}
+.k-full-copy{position:absolute;left:6vw;right:6vw;bottom:12vh;color:#fff}
+.k-full-copy .k-lead{color:rgba(255,255,255,.78);opacity:calc(var(--p)*3 - .6)}
+.k-full .k-shade{background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,.1) 60%)}
+[data-words] .w{opacity:.14;transition:opacity .25s,filter .25s;filter:blur(2px)}
+[data-words] .w.on{opacity:1;filter:none}
+/* Statement */
+.k-words{height:220vh}
+.k-words .k-sticky{display:grid;place-items:center;padding:0 8vw}
+.k-statement{font-size:clamp(2rem,5.4vw,5rem);line-height:1.08;font-weight:500;letter-spacing:-.03em;max-width:18em;text-align:center}
+.k-statement .w{margin-right:.22em}
+/* Bild + Text mit Masken-Aufdeckung */
+.k-split{display:grid;grid-template-columns:1.15fr 1fr;gap:6vw;align-items:center;padding-top:18vh;padding-bottom:18vh}
+.k-split.k-rev .k-mask{order:2}
+.k-mask{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;clip-path:inset(100% 0 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
+.k-mask.in{clip-path:inset(0 0 0 0)}
+.k-mask img,.k-mask .k-ph{transform:scale(calc(1.25 - var(--q,0)*.2)) translateY(calc((var(--q,0) - .5)*-8%));transition:transform .1s linear}
+@media(max-width:820px){.k-split{grid-template-columns:1fr}.k-split.k-rev .k-mask{order:0}}
+/* Galerie, faehrt seitlich */
+.k-gallery .k-sticky{display:flex;flex-direction:column;justify-content:center}
+.k-gallery-title{padding:0 6vw;margin-bottom:5vh}
+.k-track{display:flex;gap:3vw;padding:0 6vw;will-change:transform}
+.k-card{flex:0 0 auto;width:min(62vw,720px);aspect-ratio:3/2;overflow:hidden;border-radius:6px}
+.k-card img{transform:scale(1.12);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)} .k-card:hover img{transform:scale(1.02)}
+@media(max-width:760px){.k-card{width:80vw}}
+/* Liste */
+.k-list{padding-top:18vh;padding-bottom:12vh}
+.k-list ol{list-style:none;margin-top:6vh;border-top:1px solid var(--line)}
+.k-row{display:grid;grid-template-columns:5rem 1fr 1.3fr;gap:2rem;padding:2.2rem 0;border-bottom:1px solid var(--line);align-items:baseline}
+.k-row h3{font-size:clamp(1.3rem,2.2vw,2rem);font-weight:500;letter-spacing:-.02em}
+.k-row p{color:var(--mut);line-height:1.55}
+.k-num{font-size:.8rem;letter-spacing:.2em;color:var(--mut)}
+@media(max-width:760px){.k-row{grid-template-columns:3rem 1fr}.k-row p{grid-column:2}}
+/* Kontakt + Footer */
+.k-contact{padding-top:22vh;padding-bottom:18vh;text-align:center;display:flex;flex-direction:column;align-items:center}
+.k-contact-title{font-size:clamp(2.8rem,9vw,8.5rem)}
+.k-info{margin-top:2.4rem;color:var(--mut);font-size:.95rem}
+.k-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:2rem;padding-bottom:2.4rem;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+.k-credits{flex-basis:100%;font-size:.75rem} .k-credits summary{cursor:pointer} .k-credits li{margin:.3em 0 0 1.2em;word-break:break-all}
+/* allgemeines Einblenden */
+[data-reveal]:not([data-reveal="mask"]){opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),filter 1.1s}
+[data-reveal].in{opacity:1;transform:none;filter:none}
+/* Intro-Film: Fotos wie ein Trailer, Lichtschein, Kino-Balken, Name - am Ende schrumpft er ins Startbild */
+body.k-lock{overflow:hidden}
+.k-intro{position:fixed;inset:0;z-index:100;background:#050505;overflow:hidden;--d:1.6s;clip-path:inset(0 0 0 0 round 0px);
+  transition:clip-path 1.25s cubic-bezier(.77,0,.18,1),opacity .7s .9s}
+.k-intro.done{clip-path:inset(16% 24% 16% 24% round 28px);opacity:0;pointer-events:none}
+.k-shot{position:absolute;inset:0;opacity:0;overflow:hidden;animation:k-shot calc(var(--d)*1.4) calc(.3s + var(--i)*var(--d)) cubic-bezier(.3,.6,.3,1) both}
+.k-shot:last-child{animation-name:k-shotlast}
+.k-shot img,.k-shot .k-ph{animation:k-zoom calc(var(--d)*2) calc(.3s + var(--i)*var(--d)) linear both}
+.k-shot:nth-child(2) img{animation-name:k-panl} .k-shot:nth-child(3) img{animation-name:k-tilt} .k-shot:nth-child(4) img{animation-name:k-panr}
+@keyframes k-shot{0%{opacity:0;filter:blur(14px) brightness(1.8)}16%{opacity:1;filter:none}78%{opacity:1}100%{opacity:0}}
+@keyframes k-shotlast{0%{opacity:0;filter:blur(14px) brightness(1.8)}16%{opacity:1;filter:none}100%{opacity:1}}
+@keyframes k-zoom{from{transform:scale(1.4) rotate(.8deg)}to{transform:scale(1.06)}}
+@keyframes k-panl{from{transform:scale(1.25) translateX(6%)}to{transform:scale(1.12) translateX(-4%)}}
+@keyframes k-panr{from{transform:scale(1.25) translateX(-6%)}to{transform:scale(1.12) translateX(4%)}}
+@keyframes k-tilt{from{transform:scale(1.3) translateY(5%) rotate(-1deg)}to{transform:scale(1.08) translateY(-2%)}}
+.k-shots::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,.1),rgba(0,0,0,.7) 85%),linear-gradient(0deg,rgba(0,0,0,.45),transparent 50%)}
+.k-leak{position:absolute;inset:-25%;mix-blend-mode:screen;pointer-events:none;
+  background:radial-gradient(35% 45% at 25% 40%,rgba(255,150,70,.6),transparent 70%),radial-gradient(28% 38% at 75% 65%,rgba(255,70,110,.35),transparent 70%);
+  animation:k-leak 2.6s .6s ease-in-out infinite alternate both}
+@keyframes k-leak{0%{transform:translateX(-35%) rotate(-6deg);opacity:0}45%{opacity:.85}100%{transform:translateX(30%) rotate(4deg);opacity:.15}}
+.k-bars::before,.k-bars::after{content:"";position:absolute;left:0;right:0;height:11vh;background:#000;z-index:2;animation:k-bar 1s cubic-bezier(.7,0,.2,1) both}
+.k-bars::before{top:0;transform-origin:top} .k-bars::after{bottom:0;transform-origin:bottom}
+@keyframes k-bar{from{transform:scaleY(4.6)}to{transform:none}}
+.k-intro-t{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:0 6vw}
+.k-intro-t b{font-size:clamp(2.6rem,9vw,8.5rem);font-weight:600;text-transform:uppercase;letter-spacing:.9em;margin-right:-.9em;opacity:0;filter:blur(18px);
+  animation:k-name 2.4s .5s cubic-bezier(.2,.8,.2,1) forwards}
+.k-intro-t small{margin-top:1.4rem;font-size:clamp(.8rem,1.3vw,1.05rem);letter-spacing:.45em;text-transform:uppercase;opacity:0;animation:k-in 1.2s 1.6s forwards}
+@keyframes k-name{to{opacity:1;filter:none;letter-spacing:.28em;margin-right:-.28em}}
+.k-skip{position:absolute;right:28px;bottom:calc(11vh + 18px);z-index:4;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:99px;padding:.55em 1.1em;font:inherit;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;opacity:.75}
+.k-skip:hover{opacity:1;border-color:#fff}
+/* Startbild wie ein Film: Fotos wechseln mit Kamerafahrt, oder ein eigenes Video laeuft */
+.k-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease;overflow:hidden}
+.k-slide.on{opacity:1;animation:k-kb 9s ease-out both}
+.k-slide:nth-child(2n).on{animation-name:k-kb2}
+@keyframes k-kb{from{transform:scale(1.14) translate(1.5%,1%)}to{transform:none}}
+@keyframes k-kb2{from{transform:scale(1.14) translate(-1.5%,-1%)}to{transform:none}}
+.k-media video{display:block;width:100%;height:100%;object-fit:cover;transform:scale(calc(1.28 - var(--p)*.28))}
+/* WebGL-Uebergaenge: Leinwand ueber den Fotos, Fotos selbst dann unsichtbar */
+.k-gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.k-shots{position:absolute;inset:0}
+.k-hero .k-gl{transform:scale(calc(1.18 - var(--p)*.18))}
+.gl-on>.k-slide,.gl-on>.k-shot{visibility:hidden}
+/* Kurze Videos */
+.k-clip{display:block;width:100%;height:100%;object-fit:cover}
+.k-media .k-clip{transform:scale(calc(1.2 - var(--p)*.2))}
+/* Kachel-Raster */
+.k-bento{padding-top:16vh;padding-bottom:10vh}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(160px,19vw,270px);gap:14px;margin-top:6vh}
+.k-tile{position:relative;overflow:hidden;border-radius:14px;margin:0;background:#151515}
+.k-tile img,.k-tile .k-clip,.k-tile .k-ph{transition:transform 1.4s cubic-bezier(.2,.8,.2,1);transform:scale(1.06)}
+.k-tile:hover img,.k-tile:hover .k-clip{transform:scale(1.13)}
+.k-tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;color:#fff;font-weight:500;font-size:1.05rem;
+  background:linear-gradient(0deg,rgba(0,0,0,.65),transparent)}
+.k-grid .k-t0{grid-column:span 2;grid-row:span 2}
+.k-n2 .k-t1{grid-column:span 2;grid-row:span 2}
+.k-n3 .k-t1,.k-n3 .k-t2{grid-column:span 2}
+.k-n4 .k-t1{grid-column:span 2}
+.k-n6 .k-t5{grid-column:span 4}
+@media(max-width:760px){.k-grid{grid-template-columns:1fr 1fr}.k-grid .k-tile{grid-column:span 1!important;grid-row:span 1!important}
+  .k-grid .k-t0{grid-column:span 2!important}}
+/* Stapel-Karten */
+.k-stack{padding-top:16vh;padding-bottom:12vh}
+.k-stack-in{margin-top:6vh}
+.k-sc{position:sticky;top:calc(14vh + var(--i)*26px);height:min(72vh,640px);margin-bottom:9vh;display:grid;grid-template-columns:1.25fr 1fr;
+  border-radius:22px;overflow:hidden;background:color-mix(in srgb,var(--fg) 6%,var(--bg));border:1px solid var(--line);
+  transform-origin:center top;will-change:transform,filter;box-shadow:0 -20px 60px rgba(0,0,0,.25)}
+.k-sc-media{position:relative;overflow:hidden} .k-sc-media img,.k-sc-media .k-clip{position:absolute;inset:0}
+.k-sc-copy{padding:clamp(24px,4vw,64px);display:flex;flex-direction:column;justify-content:flex-end;gap:1rem}
+.k-sc-copy h3{font-size:clamp(1.8rem,3.4vw,3.2rem);line-height:1;letter-spacing:-.03em;font-weight:600}
+.k-sc-copy p{color:var(--mut);line-height:1.55;max-width:28em}
+@media(max-width:760px){.k-sc{grid-template-columns:1fr;grid-template-rows:55% 45%}}
+/* Ablauf mit Linie */
+.k-steps{padding-top:16vh;padding-bottom:12vh}
+.k-steps-in{position:relative;margin-top:7vh;padding-left:56px;display:grid;gap:9vh}
+.k-line{position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.k-line i{position:absolute;inset:0;background:var(--akzent);transform-origin:top;transform:scaleY(var(--f,0))}
+.k-step{position:relative;max-width:40em}
+.k-dot{position:absolute;left:-52px;top:.35em;width:16px;height:16px;border-radius:50%;border:2px solid var(--akzent);background:var(--bg)}
+.k-step.in .k-dot{background:var(--akzent);box-shadow:0 0 0 6px color-mix(in srgb,var(--akzent) 25%,transparent)}
+.k-step b{font-size:.8rem;letter-spacing:.2em;color:var(--mut)}
+.k-step h3{font-size:clamp(1.5rem,2.6vw,2.4rem);font-weight:500;letter-spacing:-.02em;margin:.3em 0}
+.k-step p{color:var(--mut);line-height:1.6}
+/* Laufband */
+.k-marquee{overflow:hidden;padding:7vh 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.k-mq{display:flex;width:max-content;will-change:transform}
+.k-mq-row{display:flex;align-items:center;white-space:nowrap}
+.k-mq-row span{font-size:clamp(3rem,9vw,8.5rem);font-weight:600;letter-spacing:-.03em;line-height:1;padding:0 .35em;
+  color:transparent;-webkit-text-stroke:1.2px var(--fg);transition:color .4s}
+.k-mq-row span:nth-child(4n+1){color:var(--fg);-webkit-text-stroke:0}
+.k-mq-row i{font-style:normal;color:var(--akzent);font-size:clamp(1.5rem,3vw,2.6rem)}
+.k-marquee:hover .k-mq-row span{color:var(--fg)}
+/* Scroll-Fortschritt + Cursor + magnetische Buttons */
+.k-progress{position:fixed;left:0;top:0;height:2px;width:100%;z-index:60;background:var(--akzent);transform-origin:left;transform:scaleX(0)}
+.k-cursor{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid #fff;border-radius:50%;z-index:95;
+  pointer-events:none;mix-blend-mode:difference;transition:width .3s,height .3s,margin .3s,background .3s;opacity:0}
+.k-cursor.on{opacity:1} .k-cursor.big{width:74px;height:74px;margin:-37px 0 0 -37px;background:#fff}
+@media(pointer:coarse){.k-cursor{display:none}}
+.k-btn{will-change:transform}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.k-curtain{display:none}
+  .k-intro,.k-cursor{display:none}
+  [data-reveal]{opacity:1!important;transform:none!important;filter:none!important}.k-mask{clip-path:none}
+  [data-words] .w{opacity:1;filter:none}.k-frame{clip-path:none}}
+</style>
+<script>
+(function(){
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.addEventListener("DOMContentLoaded", function(){
+    // Intro-Film (einmal pro Besuch), danach landet er im Startbild
+    var intro = document.querySelector(".k-intro"), start = 1.25;
+    if (intro){
+      var seen = false; try{ seen = sessionStorage.getItem("k-intro") === "1"; }catch(e){}
+      if (reduce || seen || /ohneintro|still/.test(location.search)){ intro.remove(); intro = null; start = .3; }
+      else {
+        var n = +getComputedStyle(intro).getPropertyValue("--n") || 3, dur = (.3 + (n - 1) * 1.6 + 1.6 * 1.4) * 1000;
+        start = dur / 1000 + .35; document.body.classList.add("k-lock");
+        var fertig = function(){ if (!intro) return; var el = intro; intro = null; el.classList.add("done"); document.body.classList.remove("k-lock");
+          try{ sessionStorage.setItem("k-intro", "1"); }catch(e){}
+          document.querySelectorAll("[data-split] .w>i").forEach(function(x, i){ x.style.animationDelay = (.35 + i * .09) + "s"; });
+          setTimeout(function(){ el.remove(); }, 1700); };
+        var t = setTimeout(fertig, dur);
+        intro.querySelector(".k-skip").addEventListener("click", function(){ clearTimeout(t); fertig(); });
+        addEventListener("keydown", function(e){ if (e.key === "Escape" || e.key === " "){ clearTimeout(t); fertig(); } });
+        addEventListener("wheel", function(){ if (intro){ clearTimeout(t); fertig(); } }, { passive: true });
+        intro.addEventListener("click", function(){ clearTimeout(t); fertig(); });          // Klick irgendwo = ueberspringen
+        addEventListener("touchstart", function(){ if (intro){ clearTimeout(t); fertig(); } }, { passive: true });
+      }
+    }
+    // Titel Wort fuer Wort
+    document.querySelectorAll("[data-split]").forEach(function(h){
+      var ws = h.textContent.trim().split(/\s+/); h.textContent = "";
+      ws.forEach(function(w, i){ var s = document.createElement("span"); s.className = "w"; var x = document.createElement("i");
+        x.textContent = w; x.style.animationDelay = (start + i * .09) + "s"; s.appendChild(x); h.appendChild(s); h.appendChild(document.createTextNode(" ")); });
+    });
+    // Startbild: Fotos wechseln alle 5 s (wie ein Film)
+    var slides = [].slice.call(document.querySelectorAll(".k-hero .k-slide"));
+    if (slides.length > 1 && !reduce){ var si = 0; setTimeout(function(){ setInterval(function(){ if (!slides.length) return; slides[si].classList.remove("on");
+      si = (si + 1) % slides.length; void slides[si].offsetWidth; slides[si].classList.add("on"); }, 5000); }, Math.max(0, start - 1) * 1000); }
+    // Laufband: laeuft endlos, beim Scrollen schneller und in Scrollrichtung
+    var mqs = [].slice.call(document.querySelectorAll("[data-marquee]")), lastY = scrollY, vel = 0, dir = 1;
+    mqs.forEach(function(m){ m._x = 0; });
+    function mq(){ var dy = scrollY - lastY; lastY = scrollY; if (dy) dir = dy > 0 ? 1 : -1; vel += (Math.abs(dy) - vel) * .1;
+      mqs.forEach(function(m){ var w = m.firstElementChild.offsetWidth || 1; m._x -= (1.1 + Math.min(vel, 60) * .35) * dir;
+        if (m._x <= -w) m._x += w; if (m._x > 0) m._x -= w; m.style.transform = "translate3d(" + m._x + "px,0,0)"; });
+      if (!reduce) requestAnimationFrame(mq); }
+    if (mqs.length) requestAnimationFrame(mq);
+    // Kurze Videos laufen nur, wenn sie zu sehen sind (spart Akku und ruckelt nicht)
+    var clipIo = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+      if (e.isIntersecting){ var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }); }, { threshold: .15 });
+    if (!reduce) document.querySelectorAll("video.k-clip").forEach(function(v){ clipIo.observe(v); });
+    // Stapel-Karten: die untere wird kleiner und dunkler, wenn die naechste darueber faehrt
+    var stapel = [].slice.call(document.querySelectorAll(".k-stack-in")).map(function(s){ return [].slice.call(s.querySelectorAll(".k-sc")); });
+    var ablauf = [].slice.call(document.querySelectorAll("[data-steps]"));
+    addEventListener("scroll", function(){
+      var vh = innerHeight;
+      stapel.forEach(function(cs){ cs.forEach(function(c, i){ var n = cs[i + 1]; if (!n) return;
+        var t = Math.min(1, Math.max(0, (vh - n.getBoundingClientRect().top) / (vh * .75)));
+        c.style.transform = "scale(" + (1 - t * .07) + ")"; c.style.filter = "brightness(" + (1 - t * .45) + ")"; }); });
+      ablauf.forEach(function(a){ var r = a.getBoundingClientRect();
+        a.style.setProperty("--f", Math.min(1, Math.max(0, (vh * .65 - r.top) / r.height)).toFixed(4)); });
+    }, { passive: true });
+    // Scroll-Fortschritt
+    var bar = document.querySelector(".k-progress");
+    // Cursor-Ring + magnetische Buttons (nur Maus)
+    var cur = document.querySelector(".k-cursor");
+    if (cur && matchMedia("(pointer: fine)").matches && !reduce){
+      var mx = -100, my = -100, cx = -100, cy = -100;
+      addEventListener("mousemove", function(e){ mx = e.clientX; my = e.clientY; cur.classList.add("on");
+        var t = e.target.closest ? e.target.closest("a,button,.k-card") : null; cur.classList.toggle("big", !!t); });
+      (function loop(){ cx += (mx - cx) * .2; cy += (my - cy) * .2; cur.style.transform = "translate3d(" + cx + "px," + cy + "px,0)"; requestAnimationFrame(loop); })();
+      document.querySelectorAll(".k-btn").forEach(function(b){
+        b.addEventListener("mousemove", function(e){ var r = b.getBoundingClientRect();
+          b.style.transform = "translate(" + ((e.clientX - r.left - r.width / 2) * .25) + "px," + ((e.clientY - r.top - r.height / 2) * .35) + "px)"; });
+        b.addEventListener("mouseleave", function(){ b.style.transform = ""; }); });
+    }
+    // Einblenden, sobald sichtbar
+    // Masken sind selbst unsichtbar (clip-path) - deshalb wird bei ihnen der umgebende Abschnitt beobachtet
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){
+        (e.target._ziele || [e.target]).forEach(function(z){ z.classList.add("in"); }); io.unobserve(e.target); } }); },
+      { threshold: .12, rootMargin: "0px 0px -6% 0px" });
+    document.querySelectorAll("[data-reveal]").forEach(function(el, i){
+      var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      el.style.transitionDelay = Math.min(sib, 4) * .09 + "s";
+      if (el.getAttribute("data-reveal") === "mask" && el.parentElement){
+        var p = el.parentElement; p._ziele = (p._ziele || []).concat([el]); io.observe(p); }
+      else io.observe(el); });
+    var scenes = [].slice.call(document.querySelectorAll("[data-scene]"));
+    var pars = [].slice.call(document.querySelectorAll(".k-mask"));
+    function hscroll(s){ var t = s.querySelector(".k-track"); if (!t) return;
+      var extra = Math.max(0, t.scrollWidth - innerWidth); s.style.height = (innerHeight + extra * 1.1) + "px"; s._extra = extra; }
+    scenes.filter(function(s){ return s.hasAttribute("data-hscroll"); }).forEach(hscroll);
+    addEventListener("resize", function(){ scenes.filter(function(s){ return s.hasAttribute("data-hscroll"); }).forEach(hscroll); });
+    var ticking = false;
+    function frame(){
+      ticking = false; var vh = innerHeight;
+      if (bar){ var mxs = document.documentElement.scrollHeight - vh; bar.style.transform = "scaleX(" + (mxs > 0 ? scrollY / mxs : 0) + ")"; }
+      scenes.forEach(function(s){
+        var r = s.getBoundingClientRect(); if (r.bottom < -vh || r.top > vh * 2) return;
+        var p = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - vh)));
+        s.style.setProperty("--p", p.toFixed(4));
+        if (s._extra !== undefined){ var t = s.querySelector(".k-track"); if (t) t.style.transform = "translate3d(" + (-p * s._extra) + "px,0,0)"; }
+        s.querySelectorAll("[data-words]").forEach(function(w){
+          var ws = w.querySelectorAll(".w"), n = ws.length, k = Math.round(Math.min(1, p * 1.35) * n);
+          for (var i = 0; i < n; i++) ws[i].classList.toggle("on", i < k); });
+      });
+      pars.forEach(function(m){ var r = m.getBoundingClientRect(); var q = (vh - r.top) / (vh + r.height);
+        if (q > -0.2 && q < 1.2) m.style.setProperty("--q", Math.min(1, Math.max(0, q)).toFixed(4)); });
+    }
+    function req(){ if (!ticking){ ticking = true; requestAnimationFrame(frame); } }
+    if (!reduce){ addEventListener("scroll", req, { passive: true }); addEventListener("resize", req); }
+    else document.querySelectorAll("[data-words] .w").forEach(function(w){ w.classList.add("on"); });
+    frame();
+
+    // ---------- Weiches Scrollen (wie Premium-Seiten), nur mit Maus ----------
+    if (!reduce && matchMedia("(pointer: fine)").matches){
+      document.documentElement.style.scrollBehavior = "auto";
+      var tY = scrollY, cY = scrollY, lauf = false;
+      var maxY = function(){ return document.documentElement.scrollHeight - innerHeight; };
+      var step = function(){ cY += (tY - cY) * .085; if (Math.abs(tY - cY) < .4){ cY = tY; lauf = false; }
+        window.scrollTo(0, cY); if (lauf) requestAnimationFrame(step); };
+      var los = function(){ if (!lauf){ lauf = true; requestAnimationFrame(step); } };
+      addEventListener("wheel", function(e){
+        if (e.ctrlKey || document.body.classList.contains("k-lock")) return;
+        e.preventDefault(); tY = Math.max(0, Math.min(maxY(), tY + e.deltaY * (e.deltaMode === 1 ? 40 : 1) * 1.05)); los();
+      }, { passive: false });
+      addEventListener("scroll", function(){ if (!lauf){ tY = cY = scrollY; } }, { passive: true });
+      document.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener("click", function(e){
+        var z = a.getAttribute("href") === "#top" ? document.body : document.querySelector(a.getAttribute("href")); if (!z) return;
+        e.preventDefault(); tY = Math.max(0, Math.min(maxY(), z.getBoundingClientRect().top + scrollY)); los(); }); });
+    }
+
+    // ---------- Fluessige Bilduebergaenge mit WebGL (Fallback: normale Ueberblendung) ----------
+    function glSlides(box, srcs, opt){
+      var cv = document.createElement("canvas"); cv.className = "k-gl";
+      var gl = cv.getContext("webgl", { premultipliedAlpha: false, antialias: false });
+      if (!gl || !srcs.length) return null;
+      var VS = "attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}";
+      var FS = "precision highp float;varying vec2 v;uniform sampler2D t0,t1;uniform vec2 r,s0,s1;uniform float pr,ti,z0,z1;"
+        + "float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}"
+        + "float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}"
+        + "float fb(vec2 p){float a=0.,w=.5;for(int k=0;k<5;k++){a+=w*n(p);p*=2.03;w*=.5;}return a;}"
+        + "vec2 cv(vec2 u,vec2 im,float z){float rs=r.x/r.y,ri=im.x/im.y;vec2 sc=rs>ri?vec2(1.,ri/rs):vec2(rs/ri,1.);return (u-.5)*sc/z+.5;}"
+        + "void main(){vec2 u=v;u.y=1.-u.y;float f=fb(u*3.+vec2(ti*.05,ti*.03));"
+        + "vec2 fl=vec2(sin(ti*.4+u.y*5.),cos(ti*.35+u.x*4.))*.0025;"
+        + "float e=smoothstep(pr*1.4-.2,pr*1.4,f*.75+u.x*.25);float w=sin(pr*3.14159);"
+        + "vec2 dd=(vec2(f,fb(u*3.+7.))-.5)*.22*w;"
+        + "vec2 a=cv(u+dd*pr+fl,s0,z0),b=cv(u-dd*(1.-pr)+fl,s1,z1);float rgb=.006*w;"
+        + "vec4 A=vec4(texture2D(t0,a+vec2(rgb,0)).r,texture2D(t0,a).g,texture2D(t0,a-vec2(rgb,0)).b,1.);"
+        + "vec4 B=vec4(texture2D(t1,b+vec2(rgb,0)).r,texture2D(t1,b).g,texture2D(t1,b-vec2(rgb,0)).b,1.);"
+        + "gl_FragColor=mix(B,A,e);}";
+      function sh(t, c){ var x = gl.createShader(t); gl.shaderSource(x, c); gl.compileShader(x); return x; }
+      var pg = gl.createProgram(); gl.attachShader(pg, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pg, sh(gl.FRAGMENT_SHADER, FS));
+      gl.linkProgram(pg); if (!gl.getProgramParameter(pg, gl.LINK_STATUS)) return null; gl.useProgram(pg);
+      var bf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,1,1]), gl.STATIC_DRAW);
+      var lp = gl.getAttribLocation(pg, "p"); gl.enableVertexAttribArray(lp); gl.vertexAttribPointer(lp, 2, gl.FLOAT, false, 0, 0);
+      var U = {}; ["t0","t1","r","s0","s1","pr","ti","z0","z1"].forEach(function(k){ U[k] = gl.getUniformLocation(pg, k); });
+      gl.uniform1i(U.t0, 0); gl.uniform1i(U.t1, 1);
+      var tex = [], fail = false, geladen = 0;
+      srcs.forEach(function(src, i){
+        var im = new Image(); im.crossOrigin = "anonymous";
+        im.onload = function(){ try{ var t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+            if (gl.getError()) throw new Error("tex"); tex[i] = { t: t, w: im.naturalWidth, h: im.naturalHeight }; }
+          catch(e){ fail = true; } geladen++; };
+        im.onerror = function(){ geladen++; };
+        im.src = src;
+      });
+      var cur = 0, nxt = 0, pr = 0, t0 = performance.now(), shown = [performance.now(), 0], anim = null, sichtbar = true;
+      box.appendChild(cv);
+      function size(){ var b = box.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 1.75);
+        cv.width = Math.max(2, b.width * d); cv.height = Math.max(2, b.height * d); }
+      size(); addEventListener("resize", size);
+      new IntersectionObserver(function(es){ sichtbar = es[0].isIntersecting; }).observe(box);
+      function zoom(since){ return 1.0 + Math.min(1, (performance.now() - since) / (opt.kb || 9000)) * .12; }
+      function draw(now){
+        if (!cv.isConnected && geladen >= srcs.length && box.classList.contains("gl-on")) return;  // Intro ist weg
+        requestAnimationFrame(draw);
+        if (fail){ cv.remove(); box.classList.remove("gl-on"); return; }
+        if (!tex[cur] || !sichtbar) return;
+        var bb = box.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 1.75);
+        if (Math.abs(cv.width - bb.width * dpr) > 2 || Math.abs(cv.height - bb.height * dpr) > 2) size();
+        if (!box.classList.contains("gl-on")) box.classList.add("gl-on");
+        if (anim){ pr = Math.min(1, (now - anim) / (opt.dauer || 1400)); var e = pr < .5 ? 4*pr*pr*pr : 1 - Math.pow(-2*pr + 2, 3) / 2;
+          if (pr >= 1){ cur = nxt; anim = null; pr = 0; shown[0] = shown[1]; } else pr = e; }
+        var A = tex[cur], B = tex[nxt] || A;
+        gl.viewport(0, 0, cv.width, cv.height);
+        gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, A.t); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, B.t);
+        gl.uniform2f(U.r, cv.width, cv.height); gl.uniform2f(U.s0, A.w, A.h); gl.uniform2f(U.s1, B.w, B.h);
+        gl.uniform1f(U.pr, anim ? pr : 0); gl.uniform1f(U.ti, (now - t0) / 1000);
+        gl.uniform1f(U.z0, zoom(shown[0])); gl.uniform1f(U.z1, anim ? zoom(shown[1]) : 1);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+      requestAnimationFrame(draw);
+      return { weiter: function(){ if (anim || srcs.length < 2) return; var k = (cur + 1) % srcs.length;
+          if (!tex[k]) return; nxt = k; shown[1] = performance.now() + 200; anim = performance.now(); } };
+    }
+    if (!reduce){
+      var heroBox = document.querySelector(".k-hero .k-slides");
+      var heroImgs = heroBox ? [].slice.call(heroBox.querySelectorAll(".k-slide img")).map(function(i){ return i.currentSrc || i.src; }) : [];
+      if (heroImgs.length > 1){ var hg = glSlides(heroBox, heroImgs, { dauer: 1700, kb: 9000 });
+        if (hg){ slides.length = 0; setTimeout(function(){ setInterval(hg.weiter, 5200); }, Math.max(0, start - 1) * 1000); } }
+      var shotBox = document.querySelector(".k-intro .k-shots");
+      if (shotBox){ var shotImgs = [].slice.call(shotBox.querySelectorAll("img")).map(function(i){ return i.currentSrc || i.src; });
+        var ig = glSlides(shotBox, shotImgs, { dauer: 1000, kb: 2600 });
+        if (ig){ var k = 0, iv = setInterval(function(){ if (++k >= shotImgs.length){ clearInterval(iv); return; } ig.weiter(); }, 1600); } }
+    }
+  });
+})();
+</script>
+<style>
+.us-skip{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#000;padding:10px 16px;border-radius:6px;font:600 15px system-ui}
+.us-skip:focus{left:8px}
+:focus-visible{outline:3px solid #2563eb !important;outline-offset:3px}
+.us-preview{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#111;color:#fff;font:14px/1.4 system-ui;padding:8px 14px;text-align:center;opacity:.92}
+</style>
+</head>
+<body class="k k-dunkel k-sans">
+<a class="us-skip" href="#main-content">Skip to main content</a>
+<div class="k-intro" style="--n:2" aria-hidden="true"><div class="k-shots"><div class="k-shot" style="--i:0"><img class="" src="img/bild-1.jpg" alt="" loading="eager" decoding="async"></div><div class="k-shot" style="--i:1"><img class="" src="img/bild-3.jpg" alt="" loading="eager" decoding="async"></div></div><div class="k-leak"></div><div class="k-bars"></div><div class="k-intro-t"><b>Sabaya Hut Bakery</b><small>Fresh From the Oven</small></div><button class="k-skip" type="button">Skip intro</button></div>
+<div class="k-progress"></div><div class="k-cursor"></div>
+<header class="k-nav"><a class="k-logo" href="#top">Sabaya Hut Bakery</a><nav><a href="#s1">Fresh Every Day</a><a href="#s2">Made by Hand</a><a href="#s3">How It Works</a><a href="#s4">From Our Counter</a><a href="#kontakt">Contact</a></nav></header>
+<main id="main-content" id="top">
+<section class="k-hero" data-scene><div class="k-sticky">
+  <div class="k-media k-frame k-slides"><div class="k-slide on"><video src="img/video.mp4" poster="img/bild-1.jpg" autoplay muted loop playsinline preload="auto"></video></div></div><div class="k-shade"></div>
+  <div class="k-hero-copy"><h1 class="k-h1" data-split>Fresh From the Oven</h1>
+  <p class="k-sub">Your neighborhood bakery on East Ashlan Avenue in Fresno.</p>
+  <a class="k-btn" href="tel:+15598544444">Call now</a></div>
+  <div class="k-hint"><span></span>Scroll</div>
+</div></section>
+<section class="k-marquee" aria-hidden="true"><div class="k-mq" data-marquee><div class="k-mq-row"><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i></div><div class="k-mq-row"><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i><span>Fresh Every Day</span><i>✦</i><span>Made by Hand</span><i>✦</i><span>How It Works</span><i>✦</i><span>From Our Counter</span><i>✦</i></div></div></section>
+<section id="s1" class="k-full" data-scene><div class="k-sticky">
+  <div class="k-media"><video class="k-clip " src="img/clip-2.mp4" poster="img/clip-2.jpg" muted loop playsinline preload="metadata"></video></div><div class="k-shade"></div>
+  <div class="k-full-copy"><h2 class="k-h2" data-words><span class="w">Fresh</span> <span class="w">Every</span> <span class="w">Day</span></h2><p class="k-lead">Breads, pastries and baked treats, made fresh for everyday meals and family tables.</p></div>
+</div></section>
+<section id="s2" class="k-split k-wrap">
+  <div class="k-mask" data-reveal="mask"><img class="k-par" src="img/bild-3.jpg" alt="" loading="eager" decoding="async"></div>
+  <div class="k-copy"><h2 class="k-h2" data-reveal>Made by Hand</h2><p class="k-lead" data-reveal>Stop by, see what came out of the oven today and take your favorites home.</p></div>
+</section>
+<section id="s3" class="k-steps k-wrap"><h2 class="k-h2" data-reveal>How It Works</h2>
+  <div class="k-steps-in" data-steps><div class="k-line"><i></i></div><div class="k-step" data-reveal><span class="k-dot"></span><b>01</b>
+  <h3>Call or stop by</h3><p>Give us a call or walk in to see what’s fresh.</p></div><div class="k-step" data-reveal><span class="k-dot"></span><b>02</b>
+  <h3>Choose your favorites</h3><p>Pick from breads, pastries and sweet treats.</p></div><div class="k-step" data-reveal><span class="k-dot"></span><b>03</b>
+  <h3>Pick up or delivery</h3><p>In-store shopping and pickup. Ask about delivery.</p></div></div></section>
+<section id="s4" class="k-bento k-wrap"><h2 class="k-h2" data-reveal>From Our Counter</h2>
+  <div class="k-grid k-n3"><figure class="k-tile k-t0" data-reveal><img class="" src="img/bild-4.jpg" alt="" loading="eager" decoding="async"><figcaption>Fresh Bread</figcaption></figure><figure class="k-tile k-t1" data-reveal><video class="k-clip " src="img/clip-1.mp4" poster="img/clip-1.jpg" muted loop playsinline preload="metadata"></video><figcaption>Sweet Treats</figcaption></figure><figure class="k-tile k-t2" data-reveal><img class="" src="img/bild-3.jpg" alt="" loading="eager" decoding="async"><figcaption>Pastries</figcaption></figure></div></section>
+<section id="s5" class="k-full" data-scene><div class="k-sticky">
+  <div class="k-media"><img class="" src="img/bild-1.jpg" alt="" loading="eager" decoding="async"></div><div class="k-shade"></div>
+  <div class="k-full-copy"><h2 class="k-h2" data-words><span class="w">Visit</span> <span class="w">Us</span> <span class="w">Today</span></h2><p class="k-lead">Find us at 2420 East Ashlan Avenue in Fresno.</p></div>
+</div></section>
+<section id="s6" class="k-words" data-scene><div class="k-sticky">
+  <p class="k-statement" data-words><span class="w">Sabaya</span> <span class="w">Hut</span> <span class="w">Bakery,</span> <span class="w">2420</span> <span class="w">E</span> <span class="w">Ashlan</span> <span class="w">Ave,</span> <span class="w">Fresno,</span> <span class="w">CA</span> <span class="w">93726,</span> <span class="w">Phone</span> <span class="w">(559)</span> <span class="w">854-4444</span></p></div></section>
+<section id="kontakt" class="k-contact k-wrap">
+  <h2 class="k-h1 k-contact-title" data-reveal>Visit Us</h2>
+  <p class="k-lead" data-reveal>2420 E Ashlan Ave, Fresno, CA 93726<br>(559) 854-4444<br>Hours: call for current hours</p>
+  <a class="k-btn" data-reveal href="tel:+15598544444">Call now</a>
+  <p class="k-info" data-reveal>Sabaya Hut Bakery · <a href="mailto:sabayahut@gmail.com">sabayahut@gmail.com</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Sabaya Hut Bakery, 2420 E Ashlan Ave, Fresno, CA 93726" target="_blank" rel="noopener">Get directions</a></p>
+</section>
+</main>
+<footer class="k-footer k-wrap"><span>© 2026 Sabaya Hut Bakery</span><details class="k-credits"><summary>Image credits</summary><ul><li>Photo by Pexels on Pixabay, https://pixabay.com/photos/bakery-breads-assorted-assortment-1868925/</li><li>Photo by Pexels on Pixabay, https://pixabay.com/photos/doughnuts-desserts-pastries-treats-1868573/</li><li>Photo by dni2012 on Pixabay, https://pixabay.com/photos/pizza-italian-cooking-nutrition-5349414/</li><li>Photo by Ralphs_Fotos on Pixabay, https://pixabay.com/photos/donut-american-doughnuts-pastries-3448210/</li><li>Video by u_7xgcof5pvg on Pixabay, https://pixabay.com/videos/id-250784/</li><li>Video by u_zaceuk53v0 on Pixabay, https://pixabay.com/videos/id-266849/</li><li>Video by aghyadnajjar on Pixabay, https://pixabay.com/videos/id-43653/</li></ul></details></footer>
+<div class="us-preview" role="note">Design preview prepared for Sabaya Hut Bakery – not the official website of the business.</div>
+</body></html>
